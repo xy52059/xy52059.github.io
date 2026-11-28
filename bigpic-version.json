@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.8.22",
+  "versionCode": 23,
+  "versionName": "0.8.23",
   "updateUrl": "market://details?id=com.xining.bigpic",
   "updateContent": {
     "en": "1. Improved ad loading stability\n2. Fixed Google sign-in failures on some devices\n3. Fixed image upscaling failures on some devices\n4. Optimized photo picking and privacy settings with fewer permission requests",
